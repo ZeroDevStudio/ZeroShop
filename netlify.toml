@@ -1,0 +1,5 @@
+# ZS XeroShop — static site deployment settings
+[build]
+  publish = "."
+
+# No build command is needed. The site uses plain HTML, CSS, and JavaScript.

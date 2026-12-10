@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ZS XeroShop">
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#ffffff" stroke="#dbe6f5" stroke-width="2"/>
+  <path d="M10 14h34L22 34h21v8H9l22-20H10z" fill="#17263b"/>
+  <path d="M31 24h24L41 39h14L35 55H12l14-13h13l10-10H31z" fill="#216fe8"/>
+</svg>
